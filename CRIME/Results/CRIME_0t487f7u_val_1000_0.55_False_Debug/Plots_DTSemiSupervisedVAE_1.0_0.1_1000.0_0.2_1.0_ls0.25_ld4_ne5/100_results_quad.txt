@@ -1,0 +1,30 @@
+Context Model Confusion Matrix:
+[[85044  8803 20863  6261]
+ [58926 34180  3258  2370]
+ [14942  2424  9727  1812]
+ [ 7463 14520   868 26530]]
+Context Model Sensitivity: [0.703 0.346 0.337 0.537]
+Context Model Specificity: [0.541 0.871 0.907 0.958]
+Context Model Accuracy: [0.607 0.697 0.852 0.888]
+Context Model False Positive Rate: [0.459 0.129 0.093 0.042]
+Context Model Overall Weighted Accuracy: 0.4807403703359854
+Context Label Confusion Matrix:
+[[44365  8044  4203  2153]
+ [89252 35539 17038  4595]
+ [30051  3426 13382  2811]
+ [ 2707 12918    93 27414]]
+Context Label Sensitivity: [0.755 0.243 0.269 0.636]
+Context Label Specificity: [0.49  0.839 0.914 0.962]
+Context Label Accuracy: [0.542 0.546 0.807 0.915]
+Context Label False Positive Rate: [0.51  0.161 0.086 0.038]
+Context Label Overall Weighted Accuracy: 0.4756677684467139
+Model Label Confusion Matrix:
+[[47916  4543  4749  1557]
+ [47983 84030  8113  6298]
+ [24185  6643 14443  4399]
+ [  887  3518  1600 37127]]
+Model Label Sensitivity: [0.815 0.574 0.291 0.861]
+Model Label Specificity: [0.695 0.903 0.942 0.952]
+Model Label Accuracy: [0.718 0.741 0.833 0.939]
+Model Label False Positive Rate: [0.305 0.097 0.058 0.048]
+Model Label Overall Weighted Accuracy: 0.6352050003723283

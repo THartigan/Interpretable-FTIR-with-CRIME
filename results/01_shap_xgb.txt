@@ -1,0 +1,67 @@
+WARNING:root:MLP Module cannot work, probably because torch is not installed.
+INFO:root:Namespace(estimator='xgb', preprocessing='shap', mlp_lr=None, mlp_batch=10240, mlp_epochs=50, gpu=None, dropout_rate=0.1, mlp_strategy='none')
+INFO:root:Fold 0...
+[20:44:08] WARNING: /home/conda/feedstock_root/build_artifacts/xgboost-split_1703076519788/work/src/c_api/c_api.cc:1240: Saving into deprecated binary model format, please consider using `json` or `ubj`. Model format will default to JSON in XGBoost 2.2 if not specified.
+[20:44:09] WARNING: /home/conda/feedstock_root/build_artifacts/xgboost-split_1703076519788/work/src/c_api/c_api.cc:1240: Saving into deprecated binary model format, please consider using `json` or `ubj`. Model format will default to JSON in XGBoost 2.2 if not specified.
+INFO:root:Acc: 0.640, Sens: [0.684, 0.836, 0.294, 0.085] Spec: [0.794, 0.833, 0.866, 0.994]
+INFO:root:Fold 1...
+[21:05:37] WARNING: /home/conda/feedstock_root/build_artifacts/xgboost-split_1703076519788/work/src/c_api/c_api.cc:1240: Saving into deprecated binary model format, please consider using `json` or `ubj`. Model format will default to JSON in XGBoost 2.2 if not specified.
+[21:05:38] WARNING: /home/conda/feedstock_root/build_artifacts/xgboost-split_1703076519788/work/src/c_api/c_api.cc:1240: Saving into deprecated binary model format, please consider using `json` or `ubj`. Model format will default to JSON in XGBoost 2.2 if not specified.
+INFO:root:Acc: 0.714, Sens: [0.685, 0.69, 0.594, 0.942] Spec: [0.858, 0.882, 0.926, 0.942]
+INFO:root:Fold 2...
+[21:25:56] WARNING: /home/conda/feedstock_root/build_artifacts/xgboost-split_1703076519788/work/src/c_api/c_api.cc:1240: Saving into deprecated binary model format, please consider using `json` or `ubj`. Model format will default to JSON in XGBoost 2.2 if not specified.
+[21:25:57] WARNING: /home/conda/feedstock_root/build_artifacts/xgboost-split_1703076519788/work/src/c_api/c_api.cc:1240: Saving into deprecated binary model format, please consider using `json` or `ubj`. Model format will default to JSON in XGBoost 2.2 if not specified.
+INFO:root:Acc: 0.640, Sens: [0.468, 0.897, 0.285, 0.354] Spec: [0.891, 0.672, 0.891, 0.977]
+INFO:root:Fold 3...
+[21:46:17] WARNING: /home/conda/feedstock_root/build_artifacts/xgboost-split_1703076519788/work/src/c_api/c_api.cc:1240: Saving into deprecated binary model format, please consider using `json` or `ubj`. Model format will default to JSON in XGBoost 2.2 if not specified.
+[21:46:18] WARNING: /home/conda/feedstock_root/build_artifacts/xgboost-split_1703076519788/work/src/c_api/c_api.cc:1240: Saving into deprecated binary model format, please consider using `json` or `ubj`. Model format will default to JSON in XGBoost 2.2 if not specified.
+INFO:root:Acc: 0.665, Sens: [0.393, 0.922, 0.316, 0.626] Spec: [0.947, 0.621, 0.925, 0.994]
+INFO:root:Fold 4...
+[22:06:09] WARNING: /home/conda/feedstock_root/build_artifacts/xgboost-split_1703076519788/work/src/c_api/c_api.cc:1240: Saving into deprecated binary model format, please consider using `json` or `ubj`. Model format will default to JSON in XGBoost 2.2 if not specified.
+INFO:root:Acc: 0.764, Sens: [0.611, 0.898, 0.412, 0.882] Spec: [0.88, 0.882, 0.907, 0.994]
+INFO:root:Fold 5...
+[22:26:19] WARNING: /home/conda/feedstock_root/build_artifacts/xgboost-split_1703076519788/work/src/c_api/c_api.cc:1240: Saving into deprecated binary model format, please consider using `json` or `ubj`. Model format will default to JSON in XGBoost 2.2 if not specified.
+INFO:root:Acc: 0.422, Sens: [0.551, 0.493, 0.269, 0.04] Spec: [0.852, 0.625, 0.908, 0.767]
+INFO:root:Fold 6...
+[22:46:29] WARNING: /home/conda/feedstock_root/build_artifacts/xgboost-split_1703076519788/work/src/c_api/c_api.cc:1240: Saving into deprecated binary model format, please consider using `json` or `ubj`. Model format will default to JSON in XGBoost 2.2 if not specified.
+INFO:root:Acc: 0.764, Sens: [0.414, 0.966, 0.375, 0.866] Spec: [0.981, 0.702, 0.93, 0.984]
+INFO:root:Fold 7...
+[23:06:09] WARNING: /home/conda/feedstock_root/build_artifacts/xgboost-split_1703076519788/work/src/c_api/c_api.cc:1240: Saving into deprecated binary model format, please consider using `json` or `ubj`. Model format will default to JSON in XGBoost 2.2 if not specified.
+INFO:root:Acc: 0.638, Sens: [0.7, 0.626, 0.656, 0.544] Spec: [0.766, 0.895, 0.877, 0.977]
+INFO:root:Fold 8...
+[23:25:52] WARNING: /home/conda/feedstock_root/build_artifacts/xgboost-split_1703076519788/work/src/c_api/c_api.cc:1240: Saving into deprecated binary model format, please consider using `json` or `ubj`. Model format will default to JSON in XGBoost 2.2 if not specified.
+[23:25:53] WARNING: /home/conda/feedstock_root/build_artifacts/xgboost-split_1703076519788/work/src/c_api/c_api.cc:1240: Saving into deprecated binary model format, please consider using `json` or `ubj`. Model format will default to JSON in XGBoost 2.2 if not specified.
+INFO:root:Acc: 0.821, Sens: [0.721, 0.902, 0.618, 0.906] Spec: [0.964, 0.8, 0.953, 0.979]
+INFO:root:Fold 9...
+[23:46:06] WARNING: /home/conda/feedstock_root/build_artifacts/xgboost-split_1703076519788/work/src/c_api/c_api.cc:1240: Saving into deprecated binary model format, please consider using `json` or `ubj`. Model format will default to JSON in XGBoost 2.2 if not specified.
+[23:46:07] WARNING: /home/conda/feedstock_root/build_artifacts/xgboost-split_1703076519788/work/src/c_api/c_api.cc:1240: Saving into deprecated binary model format, please consider using `json` or `ubj`. Model format will default to JSON in XGBoost 2.2 if not specified.
+INFO:root:Acc: 0.683, Sens: [0.492, 0.764, 0.327, 0.968] Spec: [0.892, 0.765, 0.923, 0.947]
+
+Sensitivity:
+Normal: 	 0.57 (+/- 0.118)
+Adenoma: 	 0.80 (+/- 0.145)
+Hyperplastic: 	 0.41 (+/- 0.143)
+Cancer: 	 0.62 (+/- 0.337)
+
+Specificity:
+Normal: 	 0.88 (+/- 0.066)
+Adenoma: 	 0.77 (+/- 0.101)
+Hyperplastic: 	 0.91 (+/- 0.025)
+Cancer: 	 0.96 (+/- 0.065)
+
+Accuracy: 	 0.68 (+/- 0.103)
+
+
+GLOBAL METRICS:
+Normal :
+	Sensitivity: 0.571
+	Specificity: 0.883
+Adenoma :
+	Sensitivity: 0.799
+	Specificity: 0.763
+Hyperplastic :
+	Sensitivity: 0.429
+	Specificity: 0.911
+Cancer :
+	Sensitivity: 0.659
+	Specificity: 0.955

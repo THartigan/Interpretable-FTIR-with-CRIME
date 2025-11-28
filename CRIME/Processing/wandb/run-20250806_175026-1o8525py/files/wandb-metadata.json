@@ -1,0 +1,67 @@
+{
+  "os":  "macOS-15.5-arm64-arm-64bit-Mach-O",
+  "python":  "CPython 3.13.2",
+  "startedAt":  "2025-08-06T16:50:26.712472Z",
+  "args":  [
+    "--apriori_relevance=default",
+    "--batch_size=3584",
+    "--dataset_config=2",
+    "--dropout_rate=0.04982095409873356",
+    "--early_stop=true",
+    "--entropy_weight_0=1",
+    "--entropy_weight_1=0.2638104407053306",
+    "--entropy_weight_2=1",
+    "--entropy_weight_3=1",
+    "--input_channels=401",
+    "--leak_rate=0.12823375813326676",
+    "--learning_rate=1.7172282684357904e-05",
+    "--model_class=SCNN_TPL3",
+    "--num_epochs=100",
+    "--number_of_training_folds=2",
+    "--optimise_for=overall_accuracy",
+    "--prop_to_use=1",
+    "--scheduler_gamma=0.5",
+    "--scheduler_step_size=15",
+    "--validation_test_folds=2",
+    "--weight_decay=0.0020859677478639667"
+  ],
+  "program":  "/Volumes/T7/Part III Project/Final/Code/TROPHY/colon_data_analysis/CRIME/Processing/Ref_train.py",
+  "codePath":  "CRIME/Processing/Ref_train.py",
+  "git":  {
+    "remote":  "git@github.com:tjiagoM/colon_data_analysis.git",
+    "commit":  "b7ed88155d021c2abdabc4c59c16bf7976022c95"
+  },
+  "email":  "tjh200@cam.ac.uk",
+  "root":  "/Volumes/T7/Part III Project/Final/Code/TROPHY/colon_data_analysis/CRIME/Processing",
+  "host":  "Thomass-MacBook-Pro-6.local",
+  "executable":  "/opt/anaconda3/envs/DS_Torch/bin/python",
+  "codePathLocal":  "Ref_train.py",
+  "cpu_count":  12,
+  "cpu_count_logical":  12,
+  "disk":  {
+    "/":  {
+      "total":  "494384795648",
+      "used":  "370949935104"
+    },
+    "/System/Volumes/Data":  {
+      "total":  "494384795648",
+      "used":  "370949935104"
+    }
+  },
+  "memory":  {
+    "total":  "25769803776"
+  },
+  "cpu":  {
+    "count":  12,
+    "countLogical":  12
+  },
+  "apple":  {
+    "name":  "Apple M4 Pro",
+    "ecpuCores":  4,
+    "pcpuCores":  8,
+    "gpuCores":  16,
+    "memoryGb":  24,
+    "swapTotalBytes":  "5368709120",
+    "ramTotalBytes":  "25769803776"
+  }
+}

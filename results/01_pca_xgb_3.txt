@@ -1,0 +1,34 @@
+WARNING:root:MLP Module cannot work, probably because torch is not installed.
+INFO:root:Namespace(estimator='xgb', preprocessing='pca', mlp_lr=None, mlp_batch=10240, mlp_epochs=50, gpu=None, dropout_rate=0.1, mlp_strategy='none', features_to_select=None, num_classes=3)
+INFO:root:Fold 0...
+INFO:root:Acc: 0.659, Sens: [0.837, 0.658, 0.089] Spec: [0.591, 0.845, 0.994]
+INFO:root:Fold 1...
+INFO:root:Acc: 0.685, Sens: [0.683, 0.633, 0.851] Spec: [0.701, 0.862, 0.94]
+INFO:root:Fold 2...
+INFO:root:Acc: 0.730, Sens: [0.691, 0.854, 0.312] Spec: [0.829, 0.722, 0.97]
+INFO:root:Fold 3...
+INFO:root:Acc: 0.740, Sens: [0.554, 0.905, 0.701] Spec: [0.899, 0.685, 0.993]
+INFO:root:Fold 4...
+INFO:root:Acc: 0.842, Sens: [0.83, 0.863, 0.785] Spec: [0.863, 0.873, 0.99]
+INFO:root:Fold 5...
+INFO:root:Acc: 0.573, Sens: [0.8, 0.508, 0.145] Spec: [0.828, 0.681, 0.812]
+INFO:root:Fold 6...
+INFO:root:Acc: 0.792, Sens: [0.496, 0.957, 0.862] Spec: [0.943, 0.693, 0.977]
+INFO:root:Fold 7...
+INFO:root:Acc: 0.749, Sens: [0.971, 0.597, 0.51] Spec: [0.678, 0.903, 0.983]
+INFO:root:Fold 8...
+INFO:root:Acc: 0.828, Sens: [0.767, 0.881, 0.762] Spec: [0.909, 0.792, 0.98]
+INFO:root:Fold 9...
+INFO:root:Acc: 0.724, Sens: [0.583, 0.742, 0.951] Spec: [0.826, 0.767, 0.949]
+
+Sensitivity:
+Normal +: 	 0.72 (+/- 0.140)
+Adenoma: 	 0.76 (+/- 0.145)
+Cancer: 	 0.60 (+/- 0.297)
+
+Specificity:
+Normal +: 	 0.81 (+/- 0.108)
+Adenoma: 	 0.78 (+/- 0.080)
+Cancer: 	 0.96 (+/- 0.052)
+
+Accuracy: 	 0.73 (+/- 0.076)

@@ -1,0 +1,15 @@
+Context Model Sensitivity: [0.919 0.607]
+Context Model Specificity: [0.607 0.919]
+Context Model Accuracy: [0.876 0.876]
+Context Model False Positive Rate: [0.393 0.081]
+Context Model Overall Weighted Accuracy: 0.7630520938355697
+Context Label Sensitivity: [0.911 0.523]
+Context Label Specificity: [0.523 0.911]
+Context Label Accuracy: [0.854 0.854]
+Context Label False Positive Rate: [0.477 0.089]
+Context Label Overall Weighted Accuracy: 0.7167331789778383
+Model Label Sensitivity: [0.973 0.771]
+Model Label Specificity: [0.771 0.973]
+Model Label Accuracy: [0.943 0.943]
+Model Label False Positive Rate: [0.229 0.027]
+Model Label Overall Weighted Accuracy: 0.8717210306541727

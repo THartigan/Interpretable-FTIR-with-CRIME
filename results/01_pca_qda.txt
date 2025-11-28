@@ -1,0 +1,50 @@
+INFO:root:Namespace(estimator='qda', preprocessing='pca')
+INFO:root:Fold 0...
+INFO:root:Acc: 0.474, Sens: [0.479, 0.547, 0.275, 0.381] Spec: [0.857, 0.853, 0.724, 0.877]
+INFO:root:Fold 1...
+INFO:root:Acc: 0.531, Sens: [0.426, 0.534, 0.199, 0.97] Spec: [0.867, 0.816, 0.839, 0.843]
+INFO:root:Fold 2...
+INFO:root:Acc: 0.502, Sens: [0.649, 0.515, 0.232, 0.544] Spec: [0.927, 0.804, 0.926, 0.682]
+INFO:root:Fold 3...
+INFO:root:Acc: 0.731, Sens: [0.346, 0.832, 0.429, 0.967] Spec: [0.957, 0.786, 0.924, 0.941]
+INFO:root:Fold 4...
+INFO:root:Acc: 0.570, Sens: [0.489, 0.601, 0.293, 0.917] Spec: [0.893, 0.831, 0.89, 0.805]
+INFO:root:Fold 5...
+INFO:root:Acc: 0.361, Sens: [0.416, 0.333, 0.26, 0.541] Spec: [0.857, 0.795, 0.893, 0.619]
+INFO:root:Fold 6...
+INFO:root:Acc: 0.517, Sens: [0.294, 0.528, 0.279, 0.931] Spec: [0.984, 0.685, 0.965, 0.658]
+INFO:root:Fold 7...
+INFO:root:Acc: 0.433, Sens: [0.546, 0.542, 0.055, 0.673] Spec: [0.604, 0.93, 0.941, 0.822]
+INFO:root:Fold 8...
+INFO:root:Acc: 0.457, Sens: [0.379, 0.457, 0.254, 0.944] Spec: [0.976, 0.655, 0.954, 0.639]
+INFO:root:Fold 9...
+INFO:root:Acc: 0.516, Sens: [0.236, 0.586, 0.521, 0.628] Spec: [0.88, 0.729, 0.911, 0.792]
+
+Sensitivity:
+Normal: 	 0.43 (+/- 0.115)
+Adenoma: 	 0.55 (+/- 0.119)
+Hyperplastic: 	 0.28 (+/- 0.119)
+Cancer: 	 0.75 (+/- 0.209)
+
+Specificity:
+Normal: 	 0.88 (+/- 0.103)
+Adenoma: 	 0.79 (+/- 0.077)
+Hyperplastic: 	 0.90 (+/- 0.067)
+Cancer: 	 0.77 (+/- 0.105)
+
+Accuracy: 	 0.51 (+/- 0.092)
+
+
+GLOBAL METRICS:
+Normal :
+	Sensitivity: 0.428
+	Specificity: 0.879
+Adenoma :
+	Sensitivity: 0.546
+	Specificity: 0.791
+Hyperplastic :
+	Sensitivity: 0.266
+	Specificity: 0.898
+Cancer :
+	Sensitivity: 0.791
+	Specificity: 0.767

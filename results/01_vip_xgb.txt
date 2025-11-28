@@ -1,0 +1,61 @@
+WARNING:root:MLP Module cannot work, probably because torch is not installed.
+INFO:root:Namespace(estimator='xgb', preprocessing='vip', mlp_lr=None, mlp_batch=10240, mlp_epochs=50, gpu=None, dropout_rate=0.1, mlp_strategy='none')
+INFO:root:Fold 0...
+INFO:root:Number of VIPs>1 selected: 386
+INFO:root:Acc: 0.598, Sens: [0.688, 0.728, 0.356, 0.129] Spec: [0.806, 0.831, 0.807, 0.994]
+INFO:root:Fold 1...
+INFO:root:Number of VIPs>1 selected: 408
+INFO:root:Acc: 0.706, Sens: [0.691, 0.68, 0.596, 0.912] Spec: [0.842, 0.887, 0.926, 0.944]
+INFO:root:Fold 2...
+INFO:root:Number of VIPs>1 selected: 421
+INFO:root:Acc: 0.635, Sens: [0.459, 0.892, 0.281, 0.355] Spec: [0.896, 0.657, 0.894, 0.972]
+INFO:root:Fold 3...
+INFO:root:Number of VIPs>1 selected: 401
+INFO:root:Acc: 0.683, Sens: [0.372, 0.926, 0.314, 0.697] Spec: [0.951, 0.631, 0.935, 0.994]
+INFO:root:Fold 4...
+INFO:root:Number of VIPs>1 selected: 394
+INFO:root:Acc: 0.760, Sens: [0.616, 0.898, 0.395, 0.868] Spec: [0.88, 0.875, 0.907, 0.993]
+INFO:root:Fold 5...
+INFO:root:Number of VIPs>1 selected: 397
+INFO:root:Acc: 0.426, Sens: [0.562, 0.498, 0.265, 0.034] Spec: [0.84, 0.633, 0.905, 0.781]
+INFO:root:Fold 6...
+INFO:root:Number of VIPs>1 selected: 414
+INFO:root:Acc: 0.752, Sens: [0.379, 0.964, 0.343, 0.863] Spec: [0.98, 0.685, 0.928, 0.982]
+INFO:root:Fold 7...
+INFO:root:Number of VIPs>1 selected: 397
+INFO:root:Acc: 0.625, Sens: [0.675, 0.623, 0.627, 0.544] Spec: [0.756, 0.891, 0.875, 0.974]
+INFO:root:Fold 8...
+INFO:root:Number of VIPs>1 selected: 415
+INFO:root:Acc: 0.808, Sens: [0.701, 0.89, 0.606, 0.904] Spec: [0.965, 0.787, 0.946, 0.978]
+INFO:root:Fold 9...
+INFO:root:Number of VIPs>1 selected: 403
+INFO:root:Acc: 0.688, Sens: [0.485, 0.772, 0.344, 0.971] Spec: [0.892, 0.764, 0.934, 0.942]
+
+Sensitivity:
+Normal: 	 0.56 (+/- 0.124)
+Adenoma: 	 0.79 (+/- 0.145)
+Hyperplastic: 	 0.41 (+/- 0.134)
+Cancer: 	 0.63 (+/- 0.328)
+
+Specificity:
+Normal: 	 0.88 (+/- 0.068)
+Adenoma: 	 0.76 (+/- 0.101)
+Hyperplastic: 	 0.91 (+/- 0.039)
+Cancer: 	 0.96 (+/- 0.061)
+
+Accuracy: 	 0.67 (+/- 0.102)
+
+
+GLOBAL METRICS:
+Normal :
+	Sensitivity: 0.562
+	Specificity: 0.882
+Adenoma :
+	Sensitivity: 0.787
+	Specificity: 0.76
+Hyperplastic :
+	Sensitivity: 0.425
+	Specificity: 0.907
+Cancer :
+	Sensitivity: 0.673
+	Specificity: 0.955

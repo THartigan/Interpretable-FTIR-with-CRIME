@@ -1,0 +1,121 @@
+_wandb:
+    value:
+        cli_version: 0.19.7.dev1
+        m: []
+        python_version: 3.11.11
+        t:
+            "1":
+                - 1
+                - 2
+                - 3
+                - 5
+                - 6
+                - 41
+                - 53
+                - 55
+            "2":
+                - 1
+                - 2
+                - 3
+                - 5
+                - 6
+                - 41
+                - 53
+                - 55
+            "3":
+                - 2
+                - 16
+                - 23
+                - 24
+                - 55
+                - 62
+            "4": 3.11.11
+            "5": 0.19.7.dev1
+            "8":
+                - 1
+                - 5
+            "12": 0.19.7.dev1
+            "13": linux-x86_64
+VAE_Model:
+    value: VAE_Transformer
+assume_model_classifications:
+    value: false
+beta:
+    value: 0.0001
+class_to_investigate:
+    value: all
+d_model:
+    value: 64
+dataset_config:
+    value: 1
+entity:
+    value: tjh200-university-of-cambridge
+eps_scale:
+    value: 1
+eval_on:
+    value: val
+gamma:
+    value: 0.5
+hidden_dim:
+    value: 64
+input_dim:
+    value: 2403
+latent_dim:
+    value: 10
+learning_rate:
+    value: 0.0005
+model_class:
+    value: SCNN_TPL3
+n_heads:
+    value: 4
+n_layers:
+    value: 3
+normalisation_lime_weights:
+    value:
+        - 0.2758581
+        - 0.27
+        - 0.02536933
+normalisation_nolime_weightings:
+    value: 0.02536933
+normalise_VAE_data:
+    value: true
+num_classes:
+    value: 4
+num_epochs:
+    value: 20
+num_to_use_per_class:
+    value: 5000
+num_training_folds:
+    value: 2
+num_val_test_folds:
+    value: 2
+output_dim:
+    value: 2403
+project:
+    value: TROPHY
+prop_to_use:
+    value: 1
+run_identifier:
+    value: CRIME_9dz88srq_val_5000_0.55_False
+save_dir:
+    value: /local/scratch/code/TROPHY/colon_data_analysis/CRIME/Results/CRIME_9dz88srq_val_5000_0.55_False/
+scale_factor:
+    value: 10000
+step_size:
+    value: 15
+sweep_id:
+    value: 9dz88srq
+threshold:
+    value: 0.55
+threshold_quantity:
+    value: val_overall_accuracy
+train_batch_size:
+    value: 32
+trained_batch_size:
+    value: 3584
+use_classifier_head:
+    value: false
+use_lime_weights_only:
+    value: false
+use_positive_data:
+    value: false

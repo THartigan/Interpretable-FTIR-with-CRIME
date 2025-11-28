@@ -1,0 +1,30 @@
+WARNING:root:MLP Module cannot work, probably because torch is not installed.
+
+Sensitivity:
+Normal: 	 0.41 (+/- 0.209)
+Adenoma: 	 0.90 (+/- 0.103)
+Hyperplastic: 	 0.25 (+/- 0.164)
+Cancer: 	 0.31 (+/- 0.267)
+
+Specificity:
+Normal: 	 0.91 (+/- 0.106)
+Adenoma: 	 0.52 (+/- 0.217)
+Hyperplastic: 	 0.95 (+/- 0.041)
+Cancer: 	 0.96 (+/- 0.039)
+
+Accuracy: 	 0.61 (+/- 0.076)
+
+
+GLOBAL METRICS:
+Normal :
+	Sensitivity: 0.409
+	Specificity: 0.91
+Adenoma :
+	Sensitivity: 0.896
+	Specificity: 0.507
+Hyperplastic :
+	Sensitivity: 0.233
+	Specificity: 0.953
+Cancer :
+	Sensitivity: 0.308
+	Specificity: 0.962
